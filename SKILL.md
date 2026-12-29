@@ -1,6 +1,6 @@
 ---
 name: aftereffects-automation
-description: 打通 Python 与 After Effects 2023 的自动化：脚本建合成、导入素材、加文字/图层、挂输出模块、aerender 无界面渲染与 ffmpeg 编码。用于"脚本控制 AE""批量渲染 AE""AE 批量建合成/加字幕/出片"。
+description: 'After Effects 2023 底层自动化桥（Python↔JSX、ae_bridge.py、aerender 无界面渲染、ffmpeg 编码）。触发词：脚本控制 AE、执行 jsx 片段、aerender 批量渲染、探测输出模块。输入：jsx 片段或合成配置；输出：RESULT 回传与渲染文件。边界：从零 MG 动画走 ae-mg-animation-kit、改模板与验收走 ae-template-retrofit-kit；本技能为两者底层依赖与唯一 ae_bridge.py 权威副本。'
 ---
 
 # After Effects 2023 自动化
